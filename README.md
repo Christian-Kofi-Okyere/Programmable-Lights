@@ -1,4 +1,4 @@
-# Lights — Small VHDL Moore Machine (CS232 Project)
+# Lights — Small VHDL Moore Machine
 
 Author: Christian Okyere
 
